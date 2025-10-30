@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Michael Whiteley | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="siteHeader">
+    <div class="containerNavWrap">
+        <div class="brand">
+        <h1 class="siteTitle"><a href="#">Michael Whiteley</a></h1>
+        <span class="siteTag">Student – CSET</span>
+        </div>
+        <button id="menuToggle" aria-expanded="false" aria-controls="primaryMenu">☰</button>
+        <nav class="mainNav">
+        <ul class="menu" id="primaryMenu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+        </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="heroContainer">
+      <div class="heroGrid">
+        <div class="heroText">
+          <h2>Hello, I'm <span class="accent">Michael Whiteley</span></h2>
+          <p class="lead">
+            A passionate and motivated student in Computer Software Engineering Technologies(CSET) at Thaddeus Stevens College of Technology. 
+            I’m a hard worker who always strives to learn, improve, and give my best in everything I do.
+          </p>
+        </div>
+        <div class="heroCard">
+          <img src="img/me.jpg" class="avatar">
+        </div>
+      </div>
+    </section>
+    <section class="sectionContainer" id="about">
+      <div class="sectionHead">
+        <h3>About Me</h3>
+      </div>
+      <p>
+        I am a dedicated and curious learner currently studying Computer Software Engineering Technologies(CSET). 
+        My focus is on front-end development and UI/UX design, where I enjoy turning ideas into clean, functional, and creative web experiences. 
+        I’m eager to continue growing my skills and contribute to meaningful projects.
+      </p>
+      <div class="contactCard">
+        <h4>Contact Info</h4>
+        <ul class="mutedList">
+          <li><strong>Email:</strong> mw78396@gmail.com</li>
+          <li><strong>Phone:</strong> 267-917-3658</li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/KickMC19" target="_blank">github.com/KickMC19</a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="sectionContainer" id="skills">
+      <div class="sectionHead">
+        <h3>Skills</h3>
+      </div>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Node.js</li>
+        <li>UI/UX Design</li>
+        <li>Git</li>
+      </ul>
+    </section>
+    <section class="sectionContainer" id="projects">
+      <div class="sectionHead">
+        <h3>Projects</h3>
+      </div>
+      <div class="grid">
+        <div class="cardProject" data-tags="javascriptGame">
+          <img src="img/Tic.png" alt="">
+          <div class="cardBody">
+            <h4>Tic-Tac-Toe</h4>
+            <p>A simple browser-based tic-tac-toe game.</p>
+            <div class="cardActions">
+              <a href="https://kickmc19.github.io/tic-tac-toe/" target="_blank" class="btn">Page</a>
+              <a href="https://github.com/KickMC19/tic-tac-toe" target="_blank" class="btnGhost">Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="cardProject" data-tags="javascriptGame">
+          <img src="img/RPS.png" alt="">
+          <div class="cardBody">
+            <h4>Rock-Paper-Scissors</h4>
+            <p>A fun and interactive rock-paper-scissors game.</p>
+            <div class="cardActions">
+              <a href="https://kickmc19.github.io/Rock-Paper-Scissors-Game/" target="_blank" class="btn">Page</a>
+              <a href="https://github.com/KickMC19/Rock-Paper-Scissors-Game" target="_blank" class="btnGhost">Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="cardProject" data-tags="javascriptTool">
+          <img src="img/Calc.png" alt="">
+          <div class="cardBody">
+            <h4>Calculator</h4>
+            <p>A fully functioning calculator built with JavaScript.</p>
+            <div class="cardActions">
+              <a href="https://kickmc19.github.io/Calculator/" target="_blank" class="btn">Page</a>
+              <a href="https://github.com/KickMC19/Calculator" target="_blank" class="btnGhost">Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="siteFooter">
+    <p class="small">© <span id="year"></span> Michael Whiteley. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
